@@ -1,0 +1,17 @@
+Jane Smith
+jane.smith@example.com | (555) 987-6543 | linkedin.com/in/janesmith
+
+Summary
+Backend-focused software engineer with 3 years of experience building and scaling REST APIs.
+
+Experience
+Software Engineer, TechCorp (2022-Present)
+- Built and maintained REST APIs using Python and Flask.
+- Used Docker to containerize services for deployment.
+- Wrote SQL queries against a PostgreSQL database.
+
+Education
+B.S. in Computer Science, State University (2022)
+
+Skills
+Python, Flask, REST API, Docker, SQL, Git, Machine Learning, Scikit-learn

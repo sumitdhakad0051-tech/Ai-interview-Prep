@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>AI Interview Preparation System</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <main>
+    <h1>AI Interview Preparation System</h1>
+    <p class="subtitle">Upload your resume and a job description to get a personalized readiness report.</p>
+
+    <section class="card">
+      <h2>1. Upload Resume</h2>
+      <input type="file" id="resumeFile" accept=".pdf,.docx,.txt">
+      <button onclick="uploadResume()">Parse Resume</button>
+      <pre id="resumeOutput"></pre>
+    </section>
+
+    <section class="card">
+      <h2>2. Paste Job Description</h2>
+      <textarea id="jdText" rows="6" placeholder="Paste the job description here..."></textarea>
+      <button onclick="runMatch()">Analyze Match</button>
+      <pre id="matchOutput"></pre>
+    </section>
+
+    <section class="card">
+      <h2>3. Interview Questions</h2>
+      <button onclick="getQuestions()">Generate Questions</button>
+      <pre id="questionsOutput"></pre>
+    </section>
+  </main>
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

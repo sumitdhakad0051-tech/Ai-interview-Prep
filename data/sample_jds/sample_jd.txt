@@ -1,0 +1,8 @@
+We are hiring a Backend Engineer to join our platform team.
+
+Requirements:
+- Strong experience with Python and Flask or FastAPI
+- Experience with Docker and cloud platforms (AWS preferred)
+- Familiarity with MongoDB or other NoSQL databases
+- Understanding of REST API design
+- Bonus: experience with Machine Learning and NLP (spaCy, Hugging Face Transformers)

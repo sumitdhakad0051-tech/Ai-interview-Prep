@@ -1,0 +1,27 @@
+# --- Backend ---
+Flask==3.0.3
+flask-cors==4.0.1
+python-dotenv==1.0.1
+
+# --- NLP ---
+nltk==3.8.1
+spacy==3.7.5
+sentence-transformers==3.0.1
+transformers==4.44.2
+torch==2.4.0
+
+# --- ML ---
+scikit-learn==1.5.1
+numpy==1.26.4
+pandas==2.2.2
+
+# --- File parsing ---
+pdfplumber==0.11.4
+python-docx==1.1.2
+
+# --- Database ---
+pymongo==4.8.0   # optional, only if MONGO backend is used
+
+# --- Utilities ---
+gunicorn==22.0.0
+pytest==8.3.2

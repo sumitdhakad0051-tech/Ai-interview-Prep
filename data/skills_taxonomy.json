@@ -1,0 +1,11 @@
+{
+  "programming_languages": ["python", "java", "javascript", "typescript", "c++", "c#", "go", "sql", "r"],
+  "web_backend": ["flask", "fastapi", "django", "node.js", "express", "rest api", "graphql"],
+  "ml_ai": ["machine learning", "deep learning", "scikit-learn", "tensorflow", "pytorch", "nlp",
+            "natural language processing", "computer vision", "transformers", "sentence transformers",
+            "hugging face", "llm", "prompt engineering"],
+  "data": ["pandas", "numpy", "data analysis", "data visualization", "power bi", "tableau", "etl"],
+  "databases": ["mongodb", "sqlite", "postgresql", "mysql", "redis", "elasticsearch"],
+  "devops_cloud": ["docker", "kubernetes", "aws", "azure", "gcp", "ci/cd", "git", "render", "linux"],
+  "soft_skills": ["communication", "leadership", "teamwork", "problem solving", "project management"]
+}
