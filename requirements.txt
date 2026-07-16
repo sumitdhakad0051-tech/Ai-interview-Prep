@@ -4,6 +4,10 @@ flask-cors==4.0.1
 python-dotenv==1.0.1
 
 # --- NLP ---
+# NOTE: --extra-index-url below pulls the CPU-only build of torch, which is
+# far smaller/lighter than the default CUDA build. This matters a lot on
+# Render's free tier (512MB RAM, limited build size) since we never need GPU.
+--extra-index-url https://download.pytorch.org/whl/cpu
 nltk==3.8.1
 spacy==3.7.5
 sentence-transformers==3.0.1
@@ -12,7 +16,7 @@ torch==2.4.0
 
 # --- ML ---
 scikit-learn==1.5.1
-numpy==1.26
+numpy==1.26.4
 pandas==2.2.2
 
 # --- File parsing ---
