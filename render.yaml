@@ -1,0 +1,5 @@
+services:
+  - type: web
+    name: ai-interview-prep
+    env: docker
+    plan: free
